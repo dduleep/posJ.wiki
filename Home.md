@@ -1,4 +1,4 @@
-### # User Guide
+### User Guide
 
 1. [MySQL Community Server 5.6](https://dev.mysql.com/downloads/mysql/5.6.html#downloads)
 2. [Java SE Development Kit 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
